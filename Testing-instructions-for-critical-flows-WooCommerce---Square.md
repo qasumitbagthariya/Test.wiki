@@ -5,3 +5,11 @@ The plugin should be installed and activated without any error or trouble.
 1. Install the plugin zip in the Plugin Uploader screen of the store
 
 ---
+
+# Verify WooCommerce Square Integration for SSL Compliance
+
+1. Download the Plugin zip from Woo account or GitHub
+2. Install the plugin zip in Plugin Uploader screen
+3. Access the website without using SSL by entering the URL starting with ""http://"" instead of ""https://""."
+
+---
