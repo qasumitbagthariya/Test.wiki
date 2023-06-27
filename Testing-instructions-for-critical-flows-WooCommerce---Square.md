@@ -18,7 +18,7 @@ Without SSL should give notice in the admin area.
 WooCommerce Square: WooCommerce is not being forced over SSL; your customers' payment data may be at risk. Verify your site URLs here
 
 ---
-# Check Square extension related tabs and settings should appear in wp-admin > Woocommerce > Setting dashboard
+# Check Square extension related tabs and settings should appear.
 
 After activating the Square extension, the "Square" tabs should appear in Dashboard.
 
