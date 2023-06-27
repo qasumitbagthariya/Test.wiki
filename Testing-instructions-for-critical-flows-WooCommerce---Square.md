@@ -15,6 +15,9 @@ The plugin should be installed and activated without any error or trouble.
 3. Access the website without using SSL by entering the URL starting with ""http://"" instead of ""https://""."
 
 ### Expected Result
+Without SSL should give notice in admin area.
+WooCommerce Square: WooCommerce is not being forced over SSL; your customers' payment data may be at risk. Verify your site URLs here
+
 
 ---
 
