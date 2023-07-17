@@ -71,3 +71,18 @@ To verify the functionality of enabling or disabling a payment gateway in the Wo
 3. The "Finish Set-up" button appears if the payment gateway is disabled.
 
 ---
+
+### Payment Gateway > Transaction Type > Authorization
+Verify the functionality of the "Authorization" transaction type.
+
+### Test Steps
+1. Navigate the WooCommerce setting > Payment 
+2. Select Square
+3. Select transaction type > Authorization
+
+### Expected Result
+1. If the transaction Type setting is set to “Authorization”, you can manually capture these payments from the WooCommerce > Orders page.
+2. An authorized transaction can be captured for up to 6 days; after 6 days, you must ask the customer to re-authorize the transaction to capture payment.
+3. A captured amount cannot differ from the authorized amount.
+
+---
