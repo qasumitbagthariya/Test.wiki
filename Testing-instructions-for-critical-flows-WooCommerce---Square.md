@@ -38,3 +38,18 @@ Square setting tabs and square credit cards should appear as expected.
 ![image](https://github.com/qasumitbagthariya/Test/assets/67687255/858a8a3c-5812-454f-980d-0454ce5e3258)
 
 </details>
+
+---
+
+### Connect a Square account
+To verify the successful connection between WordPress and Square Live/Sandbox account for payment processing.
+
+### Test Steps
+1. Enable the Sandbox Mode via the Square settings under WP Admin > WooCommerce > Settings > Payments > Square. 
+Enable sandbox mode and then head to the section below where you’ll create an app in your Square account.
+
+2. Valid Square Live/Sandbox account credentials ""Sandbox Application ID"" and ""Sandbox Access Token"" Copy from square account and Past it to wordpress Sandbox settings and save .
+
+### Expected Result
+1. Square Settings, update tab should be visible
+
