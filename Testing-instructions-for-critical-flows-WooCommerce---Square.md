@@ -165,3 +165,22 @@ Take payments on your store with Apple Pay and Google Pay.
 
 ---
 
+### Verify the Digital Wallet Button type and color settings
+
+
+### Test Steps
+1. Navigate the WooCommerce setting > Payment 
+2. Select Square 
+3. Navigate the Digital wallet setting
+4. Select button type 
+    a. Buy now
+    b. Donate
+    c. No text
+5. Select the button color for apple pay and google pay
+
+### Expected Result
+The Button type and Button color should match the settings.
+
+--
+
+
