@@ -54,3 +54,20 @@ Enable sandbox mode and then head to the section below where you’ll create an 
 1. Square Settings, update tab should be visible
 
 ---
+
+### Enable/Disable Payment Gateway in WooCommerce Settings
+To verify the functionality of enabling or disabling a payment gateway in the WooCommerce settings.
+
+### Test Steps
+1. Log in to the WordPress admin dashboard.
+2. Navigate to the WooCommerce settings by clicking on "WooCommerce" in the left-hand menu and selecting "Settings"
+3. Click on the "Payments" tab in the settings menu.
+4. Locate the "Square – Square Credit Card" payment gateway that needs to be enabled or disabled.
+5. Click on the "Save changes" button
+
+### Expected Result
+1. The payment gateway can be enabled or disabled from the WooCommerce settings.
+2. The "Manage" button appears if the payment gateway is enabled.
+3. The "Finish Set-up" button appears if the payment gateway is disabled.
+
+---
