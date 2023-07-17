@@ -97,6 +97,6 @@ Verify the functionality of the "Authorization" transaction type with options to
 4. Checkmark  > Charge Virtual-Only Orders
 
 ### Expected Result
-
 Should automatically capture charges for orders with only Virtual products. 
+
 ---
