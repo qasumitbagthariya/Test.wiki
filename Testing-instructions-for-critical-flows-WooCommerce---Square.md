@@ -114,3 +114,21 @@ Verify the functionality of the "Authorization" transaction type with options to
 Should automatically capture orders when they are changed to Processing or Completed.
 
 ---
+
+
+
+### Payment Gateway - Accepted Card Logos
+Verify the function "Accepted card logos" 
+
+### Test Steps
+1. Navigate the WooCommerce setting > Payment 
+2. Select Square
+3. Accepted Card Logos
+4. Select the card.
+
+### Expected Result
+1. This doesn’t determine which cards are accepted, only which card logos are shown during checkout.
+2. The checkout page should display the added card.
+
+---
+
