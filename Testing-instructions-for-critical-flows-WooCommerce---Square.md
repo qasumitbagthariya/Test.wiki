@@ -100,3 +100,17 @@ Verify the functionality of the "Authorization" transaction type with options to
 Should automatically capture charges for orders with only Virtual products. 
 
 ---
+
+### Payment Gateway > Transaction Type > Capture Paid Orders
+Verify the functionality of the "Authorization" transaction type with options to charge Capture Paid orders.
+
+### Test Steps
+1. Navigate the WooCommerce setting > Payment 
+2. Select Square
+3. Select transaction type > Authorization
+4. Checkmark  > Capture Paid Orders
+
+### Expected Result
+Should automatically capture orders when they are changed to Processing or Completed.
+
+---
