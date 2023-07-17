@@ -147,5 +147,21 @@ The payment method should be saved for further checkout
 
 ---
 
+### Digital Wallet
+Take payments on your store with Apple Pay and Google Pay.
 
+### Test Steps
+1. Navigate the WooCommerce setting > Payment 
+2. Select Square 
+3. Navigate the Digital wallet setting
+4. Enable digital wallet setting
+
+### Expected Result
+1. When digital wallets are enabled, Apple Pay and Google Pay buttons will be displayed on the Product, Cart, and Checkout pages, depending on which is available to the customer.
+
+2. If Apple Pay is not supported in a particular country, a WordPress dashboard message will be displayed.
+
+3. Apple Pay is not available with Square - there was a problem with registering your store domain with Square/Apple Pay. View the Square logs to find out what caused the registration to fail.
+
+---
 
