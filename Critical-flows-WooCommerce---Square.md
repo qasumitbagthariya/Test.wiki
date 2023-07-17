@@ -11,5 +11,7 @@
 |Merchant|Payment Gateway - Accepted Card Logos|Verify the function "Accepted card logos"|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
 |Merchant|Payment Gateway|Verify Customer Profile|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
 |Merchant|Digital Wallet|Verify the Digital Wallet settings|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
+|Merchant|Payment Gateway|Verify Customer Profile|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
+|Merchant|Digital Wallet button setting|Verify the Digital Wallet Button type and color settings|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
 
 
