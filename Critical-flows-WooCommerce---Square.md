@@ -10,4 +10,6 @@
 |Merchant|Payment Gateway - Transaction Type|Verify the functionality of the "Capture Paid Orders" transaction type|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway--transaction-type--capture-paid-orders)|
 |Merchant|Payment Gateway - Accepted Card Logos|Verify the function "Accepted card logos"|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
 |Merchant|Payment Gateway|Verify Customer Profile|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
+|Merchant|Digital Wallet|Verify the Digital Wallet settings|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
+
 
