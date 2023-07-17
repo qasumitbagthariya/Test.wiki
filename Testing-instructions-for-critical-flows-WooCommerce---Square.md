@@ -53,3 +53,4 @@ Enable sandbox mode and then head to the section below where you’ll create an 
 ### Expected Result
 1. Square Settings, update tab should be visible
 
+---
