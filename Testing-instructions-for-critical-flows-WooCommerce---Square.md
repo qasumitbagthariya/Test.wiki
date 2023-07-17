@@ -86,3 +86,16 @@ Verify the functionality of the "Authorization" transaction type.
 3. A captured amount cannot differ from the authorized amount.
 
 ---
+
+### Payment Gateway > Transaction Type > Charge Virtual-Only Orders
+Verify the functionality of the "Authorization" transaction type with options to charge virtual-only orders.
+
+### Test Steps
+1. Navigate the WooCommerce setting > Payment 
+2. Select Square
+3. Select transaction type > Authorization
+4. Checkmark  > Charge Virtual-Only Orders
+
+### Expected Result
+Should automatically capture charges for orders with only Virtual products. 
+---
