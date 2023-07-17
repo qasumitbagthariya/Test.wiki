@@ -181,6 +181,6 @@ Take payments on your store with Apple Pay and Google Pay.
 ### Expected Result
 The Button type and Button color should match the settings.
 
---
+---
 
 
