@@ -9,3 +9,5 @@
 |Merchant|Payment Gateway - Transaction Type|Verify the functionality of the "Charge Virtual-Only Orders" transaction type|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway--transaction-type--charge-virtual-only-orders)|
 |Merchant|Payment Gateway - Transaction Type|Verify the functionality of the "Capture Paid Orders" transaction type|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway--transaction-type--capture-paid-orders)|
 |Merchant|Payment Gateway - Accepted Card Logos|Verify the function "Accepted card logos"|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
+|Merchant|Payment Gateway|Customer Profiles|[Refer](https://github.com/qasumitbagthariya/Test/wiki/Testing-instructions-for-critical-flows-WooCommerce---Square#payment-gateway---accepted-card-logos)|
+
